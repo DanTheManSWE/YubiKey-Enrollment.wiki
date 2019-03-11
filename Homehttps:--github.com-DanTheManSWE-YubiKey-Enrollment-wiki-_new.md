@@ -15,10 +15,13 @@ Edit config.xml
 
 If WriteToAD is set to true, make sure that the user has write-access to the specified AD Attribute. 
 **Make sure the selected AD attribute can hold at least 1024 chars**
+
 List user attributes and their limit (rangeupper)
 
-`$schema =[DirectoryServices.ActiveDirectory.ActiveDirectorySchema]::GetCurrentSchema()
-$schema.FindClass('user').optionalproperties | select name,rangeupper`
+`
+$schema =[DirectoryServices.ActiveDirectory.ActiveDirectorySchema]::GetCurrentSchema()
+$schema.FindClass('user').optionalproperties | select name,rangeupper
+`
 
 
 
