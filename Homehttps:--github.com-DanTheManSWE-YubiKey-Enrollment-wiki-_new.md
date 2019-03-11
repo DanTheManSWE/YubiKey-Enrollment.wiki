@@ -41,7 +41,7 @@ $schema.FindClass('user').optionalproperties | select name,rangeupper
 
 It might also be good to use an attribute where you can set the confidentiality bit, so it can be hidden from normal users. 
 
-The randomized PIN code is padded with two leading zeroes since a lot of users are not comfortable remebering 6-digit pins. 
+The randomized PIN code is padded with two leading zeroes since a lot of users are not comfortable remembering 6-digit pins. 
 
 That can be changed if needed by changing the maximum value to 999999 instead of 9999
 
