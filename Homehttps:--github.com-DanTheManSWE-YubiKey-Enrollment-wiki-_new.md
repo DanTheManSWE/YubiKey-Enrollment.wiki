@@ -48,3 +48,8 @@ That can be changed if needed by changing the maximum value to 999999 instead of
 `$pin = (Get-Random -Minimum 1000 -Maximum 9999).ToString("000000")`
 
 
+## Enrolling a new YubiKey
+Type the username, press Enroll Smartcard
+![](https://user-images.githubusercontent.com/16286830/54113995-b7b45300-43e9-11e9-89aa-20d8b90c40bb.png)
+
+When the PIN request is displayed, input the PIN from YubiKey Info
