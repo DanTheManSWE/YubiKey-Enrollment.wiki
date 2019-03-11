@@ -20,7 +20,7 @@ I would not recommend using it in a production environment without fully underst
 **config.xml explanation**
 * Ykman - Path to YubiKey Manager
 * SignerCert - Thumbprint of Enrollment Agent certificate
-* EncryptionKey - Encryption key used to encrypt data, needs to be between 32-64 chars
+* EncryptionKey - Encryption key used to encrypt data, needs to be between 16-32 chars
 * CertTemplate - YubiKey Smart Card certificate template
 * WriteToAD - if true, PIN, PUK, Smartcard serial will be stored in AD on the selected attribute
 * ADAttribute - AD Attribute to store PIN, PUK and Smartcard serial
