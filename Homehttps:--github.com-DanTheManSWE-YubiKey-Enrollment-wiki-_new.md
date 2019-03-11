@@ -1,6 +1,6 @@
 # Welcome to the YubiKey-Enrollment wiki!
 
-This is a Work In Progress tool, it comes with no warranty or support.
+This is a Work In Progress tool, it comes "as-is" with no warranty or support.
 I would not recommend using it in a production environment without fully understanding everything the script does. 
 
 **Pre requisites:**
