@@ -49,7 +49,7 @@ That can be changed if needed by changing the maximum value to 999999 instead of
 
 
 ## Enrolling a new YubiKey
-Type the username, press Enroll Smartcard
+Type the username, press Enroll Smartcard.
 When the PIN request is displayed, input the PIN from YubiKey Info
 
 ![](https://user-images.githubusercontent.com/16286830/54113995-b7b45300-43e9-11e9-89aa-20d8b90c40bb.png)
