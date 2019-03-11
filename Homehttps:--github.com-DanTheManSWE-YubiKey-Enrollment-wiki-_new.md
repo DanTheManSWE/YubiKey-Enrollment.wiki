@@ -50,6 +50,10 @@ That can be changed if needed by changing the maximum value to 999999 instead of
 
 ## Enrolling a new YubiKey
 Type the username, press Enroll Smartcard
+When the PIN request is displayed, input the PIN from YubiKey Info
+
 ![](https://user-images.githubusercontent.com/16286830/54113995-b7b45300-43e9-11e9-89aa-20d8b90c40bb.png)
 
-When the PIN request is displayed, input the PIN from YubiKey Info
+
+If everything is ok you should get a green light on the YubiKey image and all information will be displayed in the YubiKey Info and Log. 
+![](https://user-images.githubusercontent.com/16286830/54114018-c3a01500-43e9-11e9-8dad-2427c49da971.png)
