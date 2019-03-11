@@ -3,7 +3,7 @@
 This is a Work In Progress tool, it comes with no warranty or support.
 I would not recommend using it in a production environment without fully understanding everything the script does. 
 
-Pre requisites:
+**Pre requisites:**
 * PowerShell Version 5
 * Active Directory PowerShell module
 * Yubikey Manager (https://www.yubico.com/products/services-software/download/yubikey-manager/)
