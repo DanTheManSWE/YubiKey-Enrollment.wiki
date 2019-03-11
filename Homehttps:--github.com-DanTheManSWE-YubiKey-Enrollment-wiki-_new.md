@@ -20,7 +20,7 @@ Edit config.xml
 config.xml explanation
 
 `
-<Ykman> - Path to YubiKey Manager`
+<Ykman> - Path to YubiKey Manager
 
 <SignerCert> - Thumbprint of Enrollment Agent certificate
 
