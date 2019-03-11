@@ -18,6 +18,7 @@ Enroll a Certificate Request Agent cert on the user running the script
 
 Edit config.xml
 config.xml explanation
+
 `
 <Ykman>C:\Program Files\Yubico\YubiKey Manager\ykman.exe</Ykman> - Path to YubiKey Manager
 <SignerCert>35B332BBA72BB3752E68110C60569A8A5A5C43BF</SignerCert> - 
