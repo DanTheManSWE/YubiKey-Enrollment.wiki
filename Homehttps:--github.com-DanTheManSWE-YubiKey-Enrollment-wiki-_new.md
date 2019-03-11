@@ -20,13 +20,20 @@ Edit config.xml
 config.xml explanation
 
 `
-<Ykman> - Path to YubiKey Manager
+<Ykman> - Path to YubiKey Manager`
+
 <SignerCert> - Thumbprint of Enrollment Agent certificate
+
 <EncryptionKey> - Encryption key used to encrypt data, needs to be between 32-64 chars
+
 <CertTemplate> - YubiKey Smart Card certificate template
+
 <WriteToAD> - if true, PIN, PUK, Smartcard serial will be stored in AD on the selected attribute
+
 <ADAttribute> - AD Attribute to store PIN, PUK and Smartcard serial
+
 <DeleteOTP> - If true, both OTP keys will be deleted on the YubiKey
+
 <DeleteCachedSC> - If true, all cached smart card certs will be deleted under the user account running the script
 `
 
