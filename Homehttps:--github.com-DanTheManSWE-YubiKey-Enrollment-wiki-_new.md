@@ -14,14 +14,13 @@ Install the required pre requisites.
 Edit config.xml
 
 If WriteToAD is set to true, make sure that the user has write-access to the specified AD Attribute. 
-**Make sure the selected AD attribute can hold at least 1024 chars**
+**Make sure the selected AD attribute can hold at least 1024 chars, preferrably 2048**
 
 List user attributes and their limit (rangeupper)
-
 `
 $schema =[DirectoryServices.ActiveDirectory.ActiveDirectorySchema]::GetCurrentSchema()
 $schema.FindClass('user').optionalproperties | select name,rangeupper
 `
-
+It might also be good to use an attribute where you can set the confidentiality bit, so it can be hidden from normal users. 
 
 
