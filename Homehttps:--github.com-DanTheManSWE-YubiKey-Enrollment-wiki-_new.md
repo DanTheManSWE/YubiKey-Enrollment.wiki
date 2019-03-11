@@ -11,13 +11,11 @@ I would not recommend using it in a production environment without fully underst
 
 
 ## Quick Start Guide
-Download Zip-file containing script, config and Resources folder.
-Install the required pre requisites.
-
-Create templates for YubiKey Smart Card certificate and Enrollment Agent.
-Enroll a Certificate Request Agent cert on the user running the script
-
-Edit config.xml
+* Download Zip-file containing script, config and Resources folder.
+* Install the required pre requisites.
+* Create templates for YubiKey Smart Card certificate and Enrollment Agent.
+* Enroll a Certificate Request Agent cert on the user running the script
+* Edit config.xml
 
 **config.xml explanation**
 * Ykman - Path to YubiKey Manager
