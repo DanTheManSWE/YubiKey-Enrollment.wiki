@@ -23,4 +23,18 @@ $schema.FindClass('user').optionalproperties | select name,rangeupper
 `
 It might also be good to use an attribute where you can set the confidentiality bit, so it can be hidden from normal users. 
 
+config.xml explanation
+`
+<Configuration>
+    <Ykman>C:\Program Files\Yubico\YubiKey Manager\ykman.exe</Ykman>
+    <SignerCert>35B332BBA72BB3752E68110C60569A8A5A5C43BF</SignerCert>
+    <EncryptionKey>2fyxFMmfK8Q44TsX</EncryptionKey>
+    <CertTemplate>YubiKey</CertTemplate>
+    <WriteToAD>true</WriteToAD>
+    <ADAttribute>houseIdentifier</ADAttribute>
+    <DeleteOTP>true</DeleteOTP>
+    <DeleteCachedSC>true</DeleteCachedSC>
+</Configuration>
+`
+
 
