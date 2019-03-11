@@ -19,16 +19,16 @@ Enroll a Certificate Request Agent cert on the user running the script
 Edit config.xml
 config.xml explanation
 
-`
-<Ykman>C:\Program Files\Yubico\YubiKey Manager\ykman.exe</Ykman> - Path to YubiKey Manager
-<SignerCert>35B332BBA72BB3752E68110C60569A8A5A5C43BF</SignerCert> - Thumbprint of Enrollment Agent certificate
-<EncryptionKey>wPEyMOn83mB@2Fg$</EncryptionKey> - Encryption key used to encrypt data, needs to be between 32-64 chars
-<CertTemplate>YubiKey</CertTemplate> - YubiKey Smart Card certificate template
-<WriteToAD>true</WriteToAD> - if true, PIN, PUK, Smartcard serial will be stored in AD on the selected attribute
-<ADAttribute>houseIdentifier</ADAttribute> - AD Attribute to store PIN, PUK and Smartcard serial
-<DeleteOTP>true</DeleteOTP> - If true, both OTP keys will be deleted on the YubiKey
-<DeleteCachedSC>true</DeleteCachedSC> - If true, all cached smart card certs will be deleted under the user account running the script
-`
+
+* <Ykman>C:\Program Files\Yubico\YubiKey Manager\ykman.exe</Ykman> - Path to YubiKey Manager
+* <SignerCert>35B332BBA72BB3752E68110C60569A8A5A5C43BF</SignerCert> - Thumbprint of Enrollment Agent certificate
+* <EncryptionKey>wPEyMOn83mB@2Fg$</EncryptionKey> - Encryption key used to encrypt data, needs to be between 32-64 chars
+* <CertTemplate>YubiKey</CertTemplate> - YubiKey Smart Card certificate template
+* <WriteToAD>true</WriteToAD> - if true, PIN, PUK, Smartcard serial will be stored in AD on the selected attribute
+* <ADAttribute>houseIdentifier</ADAttribute> - AD Attribute to store PIN, PUK and Smartcard serial
+* <DeleteOTP>true</DeleteOTP> - If true, both OTP keys will be deleted on the YubiKey
+* <DeleteCachedSC>true</DeleteCachedSC> - If true, all cached smart card certs will be deleted under the user account running the script
+
 
 
 If WriteToAD is set to true, make sure that the user has write-access to the specified AD Attribute. 
